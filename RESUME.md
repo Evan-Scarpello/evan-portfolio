@@ -2,7 +2,7 @@
 
 Long Beach, NY · evan.scarpello@gmail.com · [github.com/Evan-Scarpello](https://github.com/Evan-Scarpello) · [scarpello.dev](https://scarpello.dev)
 
-Cybersecurity student (B.S. expected May 2027) and IT & technology lead at a regulated fintech lender. CompTIA Security+ certified. I run production IT for a GLBA/FCRA-regulated company — Microsoft 365/Entra, Salesforce, a ~157-device fleet, and the security perimeter — and build security-focused software: a NIST SP 800-171 self-assessment platform, AI voice agents gated by adversarial evals, and hardened full-stack web apps.
+Cybersecurity student (B.S. expected May 2027) and IT Associate at a regulated fintech lender. CompTIA Security+ certified. I run production IT for a GLBA/FCRA-regulated company — Microsoft 365/Entra, Salesforce, a ~157-device fleet, and the security perimeter — and build security-focused software: a NIST SP 800-171 self-assessment platform, AI voice agents gated by adversarial evals, and hardened full-stack web apps.
 
 ## Education
 
@@ -12,11 +12,11 @@ Cybersecurity student (B.S. expected May 2027) and IT & technology lead at a reg
 
 ## Certifications
 
-CompTIA **Security+** · CompTIA **A+** · 19 FEMA/DHS independent-study certificates (ICS-100/200, NIMS, NRF, emergency management)
+CompTIA **Security+** · CompTIA A+ (Core 1 passed) · 19 FEMA/DHS independent-study certificates (ICS-100/200, NIMS, NRF, emergency management)
 
 ## Experience
 
-### Big Think Capital — IT & Technology Lead — New York · 2026–Present
+### Big Think Capital — IT Associate — New York · Feb 2026–Present
 
 Small-business lender operating under GLBA/FCRA.
 
